@@ -6,5 +6,4 @@ Most developed systems:
 
 In progress:
  - Inspector/Editor Extension
- - Unit Test Framework (I started this before Unity released their system. I will have to test theirs before I   
-                        continue my work on this project)
+ - Unit Test Framework (I started this before Unity released their system. I will have to test theirs before I continue my work on this project)
